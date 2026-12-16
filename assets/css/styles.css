@@ -2739,3 +2739,179 @@ footer>.footer-legal a{margin:0}
 @media(max-width:850px){.faq-page .faq-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.faq-page .faq-continue-grid{grid-template-columns:1fr}}
 @media(max-width:600px){.faq-page .faq-hero{margin:0 .65rem;padding:3.8rem 1.1rem 2.5rem;border-radius:0 0 20px 20px}.faq-page .faq-hero-copy{font-size:.98rem;line-height:1.85}.faq-page .faq-scripture{padding:1.5rem 1rem}.faq-page .faq-scripture .container{padding:1.5rem 1.2rem}.faq-page .faq-questions,.faq-page .faq-continue{padding:3rem 1rem}.faq-page .faq-grid{grid-template-columns:1fr;gap:.85rem}.faq-page .faq-card,.faq-page .faq-next-card{padding:1.35rem}.faq-page .faq-section-heading{margin-bottom:1.8rem}}
+
+
+/* Homepage visual alignment: framed banner, clear navigation, and a unified footer */
+body:not(.interior-page) > header .navigation{
+  position:fixed;
+  inset:0 0 auto;
+  min-height:76px;
+  padding:.8rem clamp(1rem,4vw,4rem);
+  background:rgba(7,23,38,.94);
+  border-bottom:1px solid rgba(223,174,66,.48);
+  box-shadow:0 8px 28px rgba(0,0,0,.18);
+  backdrop-filter:blur(12px);
+}
+body:not(.interior-page) > header .navigation .logo{
+  display:block;
+  color:#f4c862;
+  font-size:clamp(1.15rem,2vw,1.55rem);
+  letter-spacing:.045em;
+  white-space:nowrap;
+}
+body:not(.interior-page) > header .navigation .nav-links{
+  align-items:center;
+  gap:clamp(.35rem,1vw,1rem);
+}
+body:not(.interior-page) > header .navigation .nav-links a{
+  display:block;
+  padding:.62rem .82rem;
+  border:1px solid transparent;
+  border-radius:999px;
+  color:#f8f6f1;
+  font-size:.72rem;
+  letter-spacing:.08em;
+  transition:background .25s ease,color .25s ease,border-color .25s ease;
+}
+body:not(.interior-page) > header .navigation .nav-links a:hover,
+body:not(.interior-page) > header .navigation .nav-links a:focus-visible{
+  color:#f4c862;
+  background:rgba(223,174,66,.1);
+  border-color:rgba(223,174,66,.45);
+}
+body:not(.interior-page) > header .navigation .menu-toggle{
+  border:1px solid rgba(223,174,66,.55);
+  border-radius:8px;
+  background:rgba(255,255,255,.04);
+}
+body:not(.interior-page) > header .navigation .menu-toggle span{background:#f4c862}
+body:not(.interior-page) > header .navigation ul.show{
+  z-index:10000;
+  top:76px;
+  height:auto;
+  max-height:calc(100vh - 76px);
+  overflow-y:auto;
+  gap:.35rem;
+  padding:1rem clamp(1rem,4vw,2rem) 1.5rem;
+  background:#071726;
+  border-top:1px solid rgba(223,174,66,.25);
+  border-bottom:1px solid rgba(223,174,66,.5);
+}
+body:not(.interior-page) > header .navigation ul.show a{
+  width:min(100%,32rem);
+  margin-inline:auto;
+  padding:.9rem 1rem;
+  border:1px solid rgba(223,174,66,.2);
+  border-radius:8px;
+  color:#f8f6f1;
+}
+body:not(.interior-page) > header .navigation ul.show a:hover,
+body:not(.interior-page) > header .navigation ul.show a:focus-visible{
+  color:#f4c862;
+  background:rgba(223,174,66,.1);
+}
+body:not(.interior-page) > main > .hero{
+  width:min(calc(100% - 2.5rem),1440px);
+  aspect-ratio:2.15 / 1;
+  min-height:clamp(300px,38vw,600px);
+  margin:clamp(5.5rem,8vw,7.5rem) auto 0;
+  border:1px solid rgba(223,174,66,.58);
+  border-radius:clamp(14px,2vw,26px);
+  background-color:#10273d;
+  background-size:cover;
+  background-position:center;
+  box-shadow:0 24px 70px rgba(7,23,38,.2);
+}
+body:not(.interior-page) > main > .hero .hero-overlay{
+  border-radius:inherit;
+  background:linear-gradient(180deg,rgba(7,23,38,.02) 34%,rgba(7,23,38,.46) 100%);
+}
+body:not(.interior-page) > footer{
+  padding:4.5rem 0 1.5rem;
+  border-top:2px solid #dfae42;
+  background:linear-gradient(145deg,#071726 0%,#10273d 68%,#132f45 100%);
+}
+body:not(.interior-page) > footer .footer-grid{
+  width:min(1120px,90%);
+  grid-template-columns:minmax(0,1.5fr) repeat(2,minmax(150px,.8fr));
+  gap:clamp(2rem,5vw,5rem);
+  padding-bottom:2.5rem;
+  border-bottom:1px solid rgba(223,174,66,.25);
+}
+body:not(.interior-page) > footer .footer-grid h3,
+body:not(.interior-page) > footer .footer-grid h4{
+  color:#f4c862;
+  margin-bottom:1rem;
+  font-family:"Montserrat",sans-serif;
+  font-size:.78rem;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+}
+body:not(.interior-page) > footer .footer-grid h3{
+  font-family:"Playfair Display",serif;
+  font-size:1.65rem;
+  letter-spacing:.02em;
+  text-transform:none;
+}
+body:not(.interior-page) > footer .footer-grid p{color:rgba(248,246,241,.76);line-height:1.75}
+body:not(.interior-page) > footer .footer-grid a{
+  width:fit-content;
+  margin:0 0 .75rem;
+  color:rgba(248,246,241,.78);
+  font-family:"Montserrat",sans-serif;
+  font-size:.9rem;
+}
+body:not(.interior-page) > footer .footer-grid a:hover{color:#f4c862}
+body:not(.interior-page) > footer > .footer-legal{
+  width:min(1120px,90%);
+  margin:1.5rem auto 0;
+  padding:0 0 1.25rem;
+  justify-content:flex-start;
+  gap:.65rem 1.5rem;
+}
+body:not(.interior-page) > footer > .footer-legal h4{
+  width:100%;
+  margin:0 0 .35rem;
+  color:#f4c862;
+  font-family:"Montserrat",sans-serif;
+  font-size:.72rem;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+}
+body:not(.interior-page) > footer > .footer-legal a{
+  color:rgba(248,246,241,.68);
+  font-size:.8rem;
+}
+body:not(.interior-page) > footer .copyright{
+  width:min(1120px,90%);
+  margin:0 auto;
+  padding-top:1rem;
+  border-top:1px solid rgba(223,174,66,.2);
+  color:rgba(248,246,241,.56);
+  font-size:.8rem;
+}
+@media(max-width:992px){
+  body:not(.interior-page) > header .navigation{justify-content:space-between}
+  body:not(.interior-page) > header .navigation .logo{display:block}
+}
+@media(max-width:768px){
+  body:not(.interior-page) > header .navigation{min-height:68px;padding:.65rem 1rem}
+  body:not(.interior-page) > header .navigation ul.show{top:68px;max-height:calc(100vh - 68px)}
+  body:not(.interior-page) > main > .hero{
+    width:calc(100% - 1.25rem);
+    aspect-ratio:1.35 / 1;
+    min-height:260px;
+    margin-top:5rem;
+    border-radius:16px;
+    background-size:cover;
+    background-position:center;
+  }
+  body:not(.interior-page) > footer{padding:3.25rem 0 1.25rem}
+  body:not(.interior-page) > footer .footer-grid{
+    grid-template-columns:1fr;
+    gap:1.75rem;
+    text-align:center;
+  }
+  body:not(.interior-page) > footer .footer-grid a{margin-inline:auto}
+  body:not(.interior-page) > footer > .footer-legal{justify-content:center;text-align:center}
+}
