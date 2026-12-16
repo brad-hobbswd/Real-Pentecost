@@ -2811,7 +2811,8 @@ body:not(.interior-page) > header .navigation ul.show a:focus-visible{
   background:rgba(223,174,66,.1);
 }
 body:not(.interior-page) > main > .hero{
-  width:min(84%,1100px);
+  width:min(84%,1100px) !important;
+  max-width:1100px !important;
   aspect-ratio:2.15 / 1;
   min-height:clamp(280px,32vw,500px);
   margin:clamp(5.5rem,8vw,7.5rem) auto 0;
@@ -2898,7 +2899,8 @@ body:not(.interior-page) > footer .copyright{
   body:not(.interior-page) > header .navigation{min-height:68px;padding:.65rem 1rem}
   body:not(.interior-page) > header .navigation ul.show{top:68px;max-height:calc(100vh - 68px)}
   body:not(.interior-page) > main > .hero{
-    width:calc(100% - 2.5rem);
+    width:calc(100% - 2.5rem) !important;
+    max-width:none !important;
     aspect-ratio:1.5 / 1;
     min-height:220px;
     margin-top:5rem;
