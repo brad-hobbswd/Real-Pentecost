@@ -2917,3 +2917,7 @@ body:not(.interior-page) > footer .copyright{
   body:not(.interior-page) > footer .footer-grid a{margin-inline:auto}
   body:not(.interior-page) > footer > .footer-legal{justify-content:center;text-align:center}
 }
+
+/* Keep the homepage banner inset on wide screens, independent of page wrappers */
+.hero{width:min(84%,1100px)!important;max-width:1100px!important;margin:clamp(5.5rem,8vw,7.5rem) auto 0!important}
+@media(max-width:768px){.hero{width:calc(100% - 2.5rem)!important;max-width:none!important;margin-top:5rem!important}}
