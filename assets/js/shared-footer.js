@@ -1,0 +1,20 @@
+(()=>{const f=document.createElement("footer");f.className="rp-site-footer";f.innerHTML=`
+<div class="rp-footer-inner">
+<div class="rp-footer-brand"><a class="rp-footer-title" href="/Real-Pentecost/">Real Pentecost</a><p>More Than a Moment,<br>A Life in the Spirit</p><span>Rediscovering the biblical pattern revealed through Scripture and the apostles' doctrine.</span></div>
+<nav aria-label="Navigate"><h2>Navigate</h2><a href="/Real-Pentecost/">Home</a><a href="/Real-Pentecost/book/">The Book</a><a href="/Real-Pentecost/chapters/">Chapters</a><a href="/Real-Pentecost/resources/">Resources</a></nav>
+<nav aria-label="Explore"><h2>Explore</h2><a href="/Real-Pentecost/author/">Author</a><a href="/Real-Pentecost/contact/">Contact</a><a href="/Real-Pentecost/faq.html">Frequently Asked Questions</a><a href="/Real-Pentecost/search.html">Study Guide</a></nav>
+<nav aria-label="Legal"><h2>Legal</h2><a href="/Real-Pentecost/privacy.html">Privacy Policy</a><a href="/Real-Pentecost/terms.html">Terms of Use</a><a href="/Real-Pentecost/copyright.html">Copyright</a></nav>
+</div><div class="rp-footer-bottom"><span>© 2026 Bradley Hobbs. All rights reserved.</span><span>Real Pentecost · A continuing life in the Spirit</span></div>`;
+const s=document.createElement("style");s.textContent=`
+.rp-site-footer{position:relative!important;inset:auto!important;width:100%!important;margin:0!important;padding:clamp(38px,5vw,64px) 0 20px!important;background:linear-gradient(145deg,#071726,#10273d 68%,#15334b)!important;border-top:2px solid #dfae42!important;color:#f8f6f1!important;font-family:"Lora",Georgia,serif!important;text-align:left!important;box-sizing:border-box!important}
+.rp-site-footer *{box-sizing:border-box}.rp-site-footer .rp-footer-inner{width:min(1120px,90%);margin:0 auto;display:grid;grid-template-columns:1.35fr repeat(3,minmax(130px,.75fr));gap:clamp(24px,4vw,58px);align-items:start}
+.rp-site-footer .rp-footer-brand{min-width:0}.rp-site-footer .rp-footer-title{display:inline-block;margin:0 0 10px;color:#f4c862;font:700 clamp(1.35rem,2.5vw,1.8rem)/1.2 "Playfair Display",Georgia,serif;text-decoration:none}
+.rp-site-footer .rp-footer-brand p{margin:0 0 12px;color:#f8f6f1;font-size:1rem;line-height:1.65}.rp-site-footer .rp-footer-brand span{display:block;max-width:340px;color:rgba(248,246,241,.68);font-size:.88rem;line-height:1.7}
+.rp-site-footer nav{position:static!important;inset:auto!important;width:auto!important;display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:flex-start!important;gap:9px!important;margin:0!important;padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important}
+.rp-site-footer nav h2{margin:3px 0 7px;color:#f4c862;font:700 .74rem/1.4 "Montserrat",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.rp-site-footer nav a{display:block;width:fit-content;margin:0;color:rgba(248,246,241,.76);font:400 .9rem/1.5 "Lora",Georgia,serif;text-decoration:none}
+.rp-site-footer nav a:hover,.rp-site-footer nav a:focus-visible{color:#f4c862}
+.rp-site-footer .rp-footer-bottom{width:min(1120px,90%);margin:34px auto 0;padding-top:15px;border-top:1px solid rgba(223,174,66,.24);display:flex;justify-content:space-between;gap:8px 22px;flex-wrap:wrap;color:rgba(248,246,241,.52);font:400 .78rem/1.5 "Montserrat",Arial,sans-serif}
+@media(max-width:820px){.rp-site-footer .rp-footer-inner{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}.rp-site-footer .rp-footer-brand{grid-column:1/-1}.rp-site-footer .rp-footer-bottom{margin-top:26px}}
+@media(max-width:560px){.rp-site-footer{padding:34px 0 17px!important}.rp-site-footer .rp-footer-inner{grid-template-columns:1fr 1fr;gap:24px 18px}.rp-site-footer .rp-footer-brand{grid-column:1/-1}.rp-site-footer nav h2{font-size:.68rem}.rp-site-footer nav a{font-size:.84rem}.rp-site-footer .rp-footer-bottom{flex-direction:column;gap:5px}}`;
+document.head.append(s);document.currentScript.before(f)})();
